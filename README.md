@@ -1,5 +1,8 @@
 # Healthcare Informatics and Business Intelligence Analyst Assignment
 
+## Link to Notebook:
+https://github.com/rayan-roy/Patient_Data_Analysis/blob/main/Python%20Analysis.ipynb
+
 ## Overview
 
 The goal of this project is to processes healthcare enrollment and outpatient visit data to generate analytical insights. The solution transforms monthly enrollment data into continuous enrollment periods and aggregates outpatient visit metrics within those periods.
