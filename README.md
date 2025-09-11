@@ -13,3 +13,19 @@ Create a single CSV file (`result.csv`) containing the following 5 fields:
 4. `ct_outpatient_visits`
 5. `ct_days_with_outpatient_visit`
 
+### Operating system and package version
+MacOS
+numpy==2.3.2
+pandas
+datetime
+
+### Setup for code reproduction
+Install the relevant packages mentioned above
+
+```
+git clone https://github.com/rayan-roy/Patient_Data_Analysis.git
+cd Patient_Data_Analysis
+```
+
+### Data Sources
+1. Patient Enrollment Data: [URL](https://docs.google.com/spreadsheets/d/1nry5xBNR45TsrHKt0u1wBj7LFtrS7aN9M2O_Jb5tSwv)
