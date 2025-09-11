@@ -48,11 +48,11 @@ This is a high level steps for the data transformation and aggregation work I di
 2. Calculate the month start/end date. 
 3. For each patient, identify continuous enrollment periods by checking if months are consecutive (no gaps)
 4. Group consecutive months into single enrollment periods with start and end dates
-5. Save the transformed data in `patient_enrollment_span.csv`. The data can be found [here](https://github.com/rayan-roy/Patient_Data_Analysis/blob/feature/analysis/patient_enrollment_span.csv). Please download it to view the data/
+5. Save the transformed data in `patient_enrollment_span.csv`. The final result can be found [here](https://github.com/rayan-roy/Patient_Data_Analysis/blob/feature/analysis/patient_enrollment_span.csv). Please download it to view the data.
 
-**Question 1**: Report the number of rows in patient_enrollment_span.csv.
+**Question 1**: Report the number of rows in `patient_enrollment_span.csv`.
 
-**Answer 1: The number of rows in patient_enrollment_span.csv is 3105**
+**Answer 1: The number of rows in `patient_enrollment_span.csv` is 3105**
 
 ---
 
@@ -66,6 +66,6 @@ This is a high level steps for the data transformation and aggregation work I di
 4. Create the final dataset with all 5 required fields and export the result in `result.csv`. The data can be found [here](https://github.com/rayan-roy/Patient_Data_Analysis/blob/feature/analysis/result.csv). Please download it to view the data.
 
 **Question 2:** Report the number of distinct values of `ct_days_with_outpatient_visit` in
-result.csv.
+`result.csv`.
 
-**Answer 2: The number of distinct values of ct_days_with_outpatient_visit is 33**
+**Answer 2: The number of distinct values of `ct_days_with_outpatient_visit` is 33**
